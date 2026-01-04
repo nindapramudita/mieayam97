@@ -1,0 +1,543 @@
+/* Reset dan dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #cc0a0a;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.navbar .logo {
+  color: white;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-links li a:hover {
+  color: #ffd500;
+}
+
+/* HERO SECTION */
+#hero {
+  background: url("../image/hero-bg.jpg") center/cover no-repeat;
+  height: 80vh;
+  position: relative;
+  color: white;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.hero-sub {
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.hero-subtitle {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+#hero {
+   position: relative;
+  background-image: url('../image/gerobak.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 60px 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+.hero-logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 4rem;
+  color: #FFD700;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.hero-sub {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+.hero-subtitle {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* TENTANG KAMI */
+.tentang-kami {
+  padding: 60px 20px;
+  background-color: #F6E9D7;
+}
+
+.tentang-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tentang-text {
+  flex: 1 1 400px;
+}
+
+.tentang-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #cc0a0a;
+}
+
+.tentang-text p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.btn-hubungi {
+  background-color: #cc0a0a;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-hubungi:hover {
+  background-color: #ffd500;
+  color: #000;
+}
+
+.tentang-image {
+  flex: 1 1 400px;
+  text-align: center;
+}
+
+.tentang-image img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* MAPS DAN PEMESANAN */
+#maps-pemesanan {
+  background-color: #F6E9D7;
+  padding: 60px 20px;
+}
+
+.maps-pemesanan-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.maps,
+.pemesanan {
+  flex: 1 1 450px;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+}
+
+.maps h3,
+.pemesanan h3 {
+  color: #cc0a0a;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Form Pemesanan */
+.form-pemesanan label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.form-pemesanan input[type="text"],
+.form-pemesanan input[type="tel"],
+.form-pemesanan textarea {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+}
+
+.form-pemesanan input[type="text"]:focus,
+.form-pemesanan input[type="tel"]:focus,
+.form-pemesanan textarea:focus {
+  border-color: #cc0a0a;
+  outline: none;
+}
+
+.btn-submit {
+  background-color: #cc0a0a;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  background-color: #ffd500;
+  color: #000;
+}
+
+/* MENU UNGGULAN */
+#menu {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+#menu h2 {
+  font-size: 2.8rem;
+  color: #cc0a0a;
+  margin-bottom: 30px;
+}
+
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.menu-item {
+  flex: 0 0 calc(25% - 30px);   /* 4 kolom di desktop */
+  max-width: 220px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 160px;                /* Batasi tinggi gambar */
+  object-fit: cover;           /* Potong gambar biar proporsional */
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  margin-bottom: 10px;
+}
+
+.menu-item p {
+  font-weight: 600;
+  color: #333;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+/* TESTIMONI SECTION */
+.ulasan-section {
+  padding: 60px 20px;
+  background-color: #F6E9D7;
+  text-align: center;
+}
+
+.ulasan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.ulasan-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ulasan-box:hover {
+  transform: translateY(-5px);
+}
+
+.ulasan-foto {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #cc0a0a;
+  margin-bottom: 15px;
+}
+
+.ulasan-info h4 {
+  font-size: 1.1rem;
+  color: #cc0a0a;
+  margin-bottom: 8px;
+}
+
+.ulasan-info p {
+  font-size: 0.95rem;
+  color: #161515;
+  line-height: 1.4;
+}
+
+/* KATEGORI MENU SLIDER */
+#kategori-menu {
+  padding: 40px 20px 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+#kategori-menu h2 {
+  font-size: 2.5rem;
+  color: #cc0a0a;
+  margin-bottom: 30px;
+}
+
+.slider-container {
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  height: auto; /* Atur otomatis */
+  padding-bottom: 10px;
+}
+
+
+.slider-wrapper {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.3s ease;
+}
+
+.slider-item {
+  flex: 0 0 220px;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.slider-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.slider-item p {
+  margin: 5px 0;
+}
+
+.counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0;
+}
+
+.jumlah {
+  min-width: 30px;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-tambah {
+  margin-top: 5px;
+  background-color: #502d1b;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn-tambah:hover {
+  background-color: #804c30;
+}
+
+#struk {
+  padding: 20px;
+  margin: 30px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+#list-struk {
+  list-style: none;
+  padding: 0;
+}
+
+#list-struk li {
+  margin-bottom: 10px;
+}
+
+.hapus-pesanan {
+  color: red;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+#total-bayar {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* Slider buttons */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #cc0a0a;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  user-select: none;
+  z-index: 10;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+/* KONTAK */
+#kontak {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+  color: #cc0a0a;
+}
+
+#kontak h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+#kontak p {
+  font-size: 1.2rem;
+  margin: 6px 0;
+  font-weight: 600;
+}
+
+
+/* FOOTER */
+footer {
+  background-color: #cc0a0a;
+  color: white;
+  text-align: center;
+  padding: 15px 20px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .tentang-container,
+  .maps-pemesanan-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .menu-list {
+    justify-content: center;
+  }
+
+  .slider-item {
+    flex: 0 0 120px;
+  }
+}
